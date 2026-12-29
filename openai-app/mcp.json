@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "fablock": {
+      "url": "https://mcp.fablock.io/mcp",
+      "headers": {
+        "X-API-Key": "${FABLOCK_API_KEY}"
+      }
+    }
+  }
+}

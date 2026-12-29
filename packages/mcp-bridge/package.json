@@ -1,0 +1,29 @@
+{
+  "name": "@fablock/mcp-bridge",
+  "mcpName": "io.fablock/fablock",
+  "version": "0.2.0",
+  "description": "Zero-drift local STDIO thin bridge for FabLock Cloud MCP (reads local PCB/Gerber/BOM/CPL files into base64 and forwards JSON-RPC verbatim to https://mcp.fablock.io/mcp).",
+  "type": "module",
+  "homepage": "https://fablock.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fablock-io/fablock-plugin.git",
+    "directory": "packages/mcp-bridge"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "fablock-mcp-bridge": "./bin/fablock-mcp-bridge.mjs"
+  },
+  "exports": {
+    ".": "./src/bridge.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "dependencies": {},
+  "license": "MIT"
+}

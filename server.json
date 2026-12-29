@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.fablock/fablock",
+  "title": "FabLock",
+  "description": "Deterministic PCB pre-fab sign-off (G1-G6) for KiCad, IPC-2581 & Gerber via RAM-only MCP.",
+  "version": "0.2.0",
+  "websiteUrl": "https://fablock.io",
+  "repository": {
+    "url": "https://github.com/fablock-io/fablock-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/fablock-io/fablock-plugin/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.fablock.io/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "FabLock API key (flk_live_...). Free tier includes 5 monthly audits at https://fablock.io/account",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

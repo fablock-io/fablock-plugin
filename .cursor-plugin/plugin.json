@@ -1,0 +1,29 @@
+{
+  "name": "fablock",
+  "version": "0.2.0",
+  "description": "Deterministic PCB and schematic pre-fabrication sign-off (G1–G6) for KiCad, IPC-2581, and Gerber + BOM/CPL. RAM-only zero source-file retention.",
+  "license": "MIT",
+  "author": {
+    "name": "FabLock",
+    "url": "https://fablock.io"
+  },
+  "homepage": "https://fablock.io",
+  "repository": "https://github.com/fablock-io/fablock-plugin",
+  "mcpServers": {
+    "fablock": {
+      "url": "https://mcp.fablock.io/mcp",
+      "headers": {
+        "X-API-Key": "${FABLOCK_API_KEY}"
+      }
+    }
+  },
+  "keywords": [
+    "pcb",
+    "kicad",
+    "ipc-2581",
+    "gerber",
+    "dfm",
+    "hardware-signoff",
+    "mcp"
+  ]
+}

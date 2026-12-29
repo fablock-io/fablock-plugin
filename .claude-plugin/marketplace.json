@@ -1,0 +1,15 @@
+{
+  "name": "fablock",
+  "description": "Official FabLock plugin marketplace for deterministic PCB pre-fabrication verification (G1-G6).",
+  "owner": {
+    "name": "FabLock",
+    "url": "https://fablock.io"
+  },
+  "plugins": [
+    {
+      "name": "fablock",
+      "source": "./",
+      "description": "Deterministic PCB and schematic pre-fabrication sign-off (G1–G6) MCP plugin and workflow skill."
+    }
+  ]
+}

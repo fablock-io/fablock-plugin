@@ -1,0 +1,18 @@
+{
+  "name": "fablock",
+  "displayName": "FabLock",
+  "version": "0.2.0",
+  "description": "Deterministic PCB and schematic pre-fabrication sign-off (G1–G6) for KiCad, IPC-2581, and Gerber + BOM/CPL. RAM-only zero source-file retention.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "FabLock",
+    "url": "https://fablock.io"
+  },
+  "homepage": "https://fablock.io",
+  "repository": "https://github.com/fablock-io/fablock-plugin",
+  "suggestedPrompts": [
+    "Audit my KiCad PCB with FabLock before releasing Gerbers to fabrication.",
+    "Check silicon pin contracts and decoupling rules for DRV8323SRTAR via FabLock.",
+    "Run a G1-G6 pre-fab sign-off gate on my Gerber ZIP and BOM/CPL."
+  ]
+}
