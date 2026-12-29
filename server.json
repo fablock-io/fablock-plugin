@@ -3,7 +3,7 @@
   "name": "io.fablock/fablock",
   "title": "FabLock",
   "description": "Deterministic PCB pre-fab sign-off (G1-G6) for KiCad, IPC-2581 & Gerber via RAM-only MCP.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "websiteUrl": "https://fablock.io",
   "repository": {
     "url": "https://github.com/fablock-io/fablock-plugin",
@@ -14,6 +14,24 @@
       "src": "https://raw.githubusercontent.com/fablock-io/fablock-plugin/main/assets/logo.png",
       "mimeType": "image/png",
       "sizes": ["512x512"]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@fablock/mcp-bridge",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FABLOCK_API_KEY",
+          "description": "FabLock API key (flk_live_...) from https://fablock.io/account",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ],
   "remotes": [

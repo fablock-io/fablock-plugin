@@ -38,18 +38,14 @@ Set `FABLOCK_API_KEY` from [fablock.io/account](https://fablock.io/account), the
 ```
 
 ### 2. Local File Access (Zero-Drift STDIO Bridge)
-When auditing local `.kicad_pcb`, `.kicad_sch`, IPC-2581, Gerber ZIP, BOM, or CPL files directly from disk, use the bundled thin bridge (`packages/mcp-bridge/`) or `https://fablock.io/mcp-bridge.mjs`:
-
-```bash
-curl -fsSL https://fablock.io/mcp-bridge.mjs -o ~/.local/bin/fablock-mcp-bridge.mjs
-```
+When auditing local `.kicad_pcb`, `.kicad_sch`, IPC-2581, Gerber ZIP, BOM, or CPL files directly from disk, use the official npm package [`@fablock/mcp-bridge`](https://www.npmjs.com/package/@fablock/mcp-bridge):
 
 ```json
 {
   "mcpServers": {
     "fablock": {
-      "command": "node",
-      "args": ["/path/to/fablock-mcp-bridge.mjs"],
+      "command": "npx",
+      "args": ["-y", "@fablock/mcp-bridge"],
       "env": {
         "FABLOCK_API_KEY": "flk_live_your_key_here"
       }
@@ -57,6 +53,8 @@ curl -fsSL https://fablock.io/mcp-bridge.mjs -o ~/.local/bin/fablock-mcp-bridge.
   }
 }
 ```
+
+Alternatively, download the standalone single-file script (zero npm required) from `https://fablock.io/mcp-bridge.mjs`.
 
 ### 3. Install Agent Skill (`skills.sh`)
 ```bash
