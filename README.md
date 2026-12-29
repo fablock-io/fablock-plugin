@@ -85,5 +85,10 @@ npx skills add fablock-io/fablock-plugin
 | `list_fab_profiles` | List fabrication capability profiles and stackups |
 | `get_account_usage` | Check monthly audit quota and account tier |
 
+## Glama Directory
+Browse tools, check quality scores, and inspect the live connector listing on [Glama (`io.fablock/fablock`)](https://glama.ai/mcp/connectors/io.fablock/fablock):
+
+[![FabLock MCP connector](https://glama.ai/mcp/connectors/io.fablock/fablock/badges/score.svg)](https://glama.ai/mcp/connectors/io.fablock/fablock)
+
 ## License
 MIT License for the plugin manifests, workflow skill, and thin STDIO bridge in this repository. FabLock Cloud services remain proprietary (`https://fablock.io/terms`).

@@ -7,14 +7,14 @@
   "homepage": "https://fablock.io",
   "repository": {
     "type": "git",
-    "url": "https://github.com/fablock-io/fablock-plugin.git",
+    "url": "git+https://github.com/fablock-io/fablock-plugin.git",
     "directory": "packages/mcp-bridge"
   },
   "engines": {
     "node": ">=20.0.0"
   },
   "bin": {
-    "fablock-mcp-bridge": "./bin/fablock-mcp-bridge.mjs"
+    "fablock-mcp-bridge": "bin/fablock-mcp-bridge.mjs"
   },
   "exports": {
     ".": "./src/bridge.mjs"
